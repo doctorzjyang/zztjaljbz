@@ -18,3 +18,10 @@ package-lock.json
 **/Thumbs.db
 **/.env
 **/.env.*
+
+# Lecture source materials are not website assets.
+/campus_health_deck_v2/*.pptx
+/campus_health_deck_v2/*.py
+/campus_health_deck_v2/*.json
+/campus_health_deck_v2/preview_*.jpg
+/campus_health_deck_v2/images/*.png
