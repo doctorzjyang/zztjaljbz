@@ -1,0 +1,1 @@
+document.getElementById('jump').addEventListener('change',function(){document.getElementById(this.value).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});});

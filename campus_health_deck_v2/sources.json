@@ -1,0 +1,42 @@
+{
+  "flu": {
+    "label": "依据：《流行性感冒诊疗方案（2025年版）》",
+    "url": "https://www.nhc.gov.cn/ylyjs/zcwj/202501/f8fcecca59a048bebc4a71847ce57594/files/1741764832851_94226.pdf"
+  },
+  "noro": {
+    "label": "依据：国家疾控局《学校等重点场所诺如病毒感染防控消毒技术指南》（2024）",
+    "url": "https://www.shanghai.gov.cn/cmsres/84/84ac15315d614fab97ebb49a2a72159a/718502af56593c701406fd13b070ed07.pdf"
+  },
+  "noro72": {
+    "label": "依据：国家疾控局“科学防病开学季”发布会（2026）；诺如防控消毒技术指南（2024）",
+    "url": "https://www.ndcpa.gov.cn/jbkzzx/c100009/common/content/content_2095400585546600448.html"
+  },
+  "hf": {
+    "label": "依据：国家卫健委《手足口病防控核心信息》（2018）；《手足口病诊疗指南》（2018）",
+    "url": "https://www.nhc.gov.cn/jkj/c100062/201803/d33b18cad567443a8c9d5c0c89040924.shtml"
+  },
+  "var": {
+    "label": "依据：中国疾控中心“水痘”科普；WHO“水痘”问答（2025）",
+    "url": "https://www.who.int/zh/news-room/questions-and-answers/item/chickenpox"
+  },
+  "winter": {
+    "label": "依据：中国疾控中心《2026年11月健康风险提示》；国家卫健委时令健康发布会；手足口监测资料",
+    "url": "https://www.chinacdc.cn/jkyj/tfggws/jswj1_14714/202611/t20261107_1842814.html"
+  },
+  "return": {
+    "label": "依据：国家疾控局开学季发布会（2026）；国家卫健委手足口核心信息；WHO水痘问答",
+    "url": "https://www.ndcpa.gov.cn/jbkzzx/c100009/common/content/content_2095400585546600448.html"
+  },
+  "return48": {
+    "label": "依据：上海市政府校园防控答问（2020-04-24）；国家疾控局开学季发布会（2026）",
+    "url": "https://www.shanghai.gov.cn/nw9820/20200906/0001-9820_1440727.html"
+  },
+  "tcm": {
+    "label": "参考：国家卫健委儿童呼吸道疾病发布会（2023-12-17）；中医理论阐释，不作免疫力检测结论",
+    "url": "https://wsjk.ln.gov.cn/wsjk/ztzl/qlzhxxgzbdfyyqfkgz/fkdt/2024012410085722610/index.shtml"
+  },
+  "health": {
+    "label": "参考：中国疾控中心《2026年11月健康风险提示》；相关疾病诊疗与防控文件",
+    "url": "https://www.chinacdc.cn/jkyj/tfggws/jswj1_14714/202611/t20261107_1842814.html"
+  }
+}

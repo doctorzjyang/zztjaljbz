@@ -396,3 +396,5 @@ blockquote {
     padding: 20px 14px;
   }
 }
+
+.lecture-list{min-width:0}.lecture-card{display:block;padding:28px;border:1px solid var(--line);background:var(--white);transition:transform .2s,box-shadow .2s}.lecture-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(55,43,29,.08)}.lecture-tag{color:var(--jade);font-size:14px}.lecture-card h3{font-size:28px;margin:12px 0}.lecture-card p{line-height:1.8}.lecture-card dl{margin:20px 0}.lecture-card dl div{display:flex;gap:16px;margin:10px 0}.lecture-card dt{color:var(--muted);flex-shrink:0}.lecture-card dd{margin:0}.lecture-link{display:inline-block;color:var(--cinnabar);border-bottom:1px solid currentColor;padding-bottom:3px}.lecture-card:focus-visible{outline:3px solid var(--jade);outline-offset:4px}@media(max-width:600px){.lecture-card{padding:20px}.lecture-card h3{font-size:24px}.lecture-card dl div{display:block}.lecture-card dd{margin-top:4px}}@media(prefers-reduced-motion:reduce){.lecture-card{transition:none}}
